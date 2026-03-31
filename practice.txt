@@ -10,4 +10,19 @@ Benefits of doing this:
 So how do I make sure that the initialized repo in my local computer showcases on Github? 
 (The benefit of moving it into GitHub is to visually see all of your files and your branches)
 
+- Steps to connect the current local repo with your GitHub Repository
+1. Create the repo in your GitHub (https://github.com/shrutikaren/testing_with_icy)
+2. git add .
+3. git commit -m "adding practice.txt"
+4. git remote add origin https://github.com/shrutikaren/testing_with_icy.git
+5. git push -u origin main  
+
+If you run into:
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/shrutikaren/testing_with_icy.git/'
+
+Create your SSH keys: 
+- Settings --> Developer Settings --> Personal Access token
+- repo + write:packages
+
 You can only use git commands once you have initialize a git repository. 
