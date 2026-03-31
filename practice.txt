@@ -24,9 +24,21 @@ fatal: Authentication failed for 'https://github.com/shrutikaren/testing_with_ic
 2. Try these commands instead:
     ssh-keygen -t ed25519 -C "your_email@example.com"
     git remote set-url origin git@github.com:shrutikaren/testing_with_icy.git
-    
+
 Create your SSH keys: 
 - Settings --> Developer Settings --> Personal Access token
 - repo + write:packages
 
 You can only use git commands once you have initialize a git repository. 
+
+Once you have your local repository into GitHub, the only commands you will need are:
+- git add .
+- git commit -m "adding ......"
+- git push
+
+In order to create a new branch, you need to do:
+- git checkout -b "<add the name of your branch>"
+- git add .
+- git commit -m "adding ...."
+- For the first time that you will push this new branch into Github, you will do "git push --set-upstream origin <branch-name>"
+- All of the future times that you push to this branch, you need to do "git push"
