@@ -1,0 +1,13 @@
+Creating a new repository
+
+Repository: container where essentially you can keep track of changes (version control)
+
+Intialize: `git init`
+Benefits of doing this: 
+- Creates .git file which basically stores all information of any kinds of changes that you have made in your branch
+- This initialization only happens locally in your computer (this repository is not on your GitHub)
+
+So how do I make sure that the initialized repo in my local computer showcases on Github? 
+(The benefit of moving it into GitHub is to visually see all of your files and your branches)
+
+You can only use git commands once you have initialize a git repository. 
