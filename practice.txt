@@ -42,3 +42,6 @@ In order to create a new branch, you need to do:
 - git commit -m "adding ...."
 - For the first time that you will push this new branch into Github, you will do "git push --set-upstream origin <branch-name>"
 - All of the future times that you push to this branch, you need to do "git push"
+
+If I wanted branch2 changes into my main branch changes, what do I do? 
+- Go into main branch, git pull origin branch2
