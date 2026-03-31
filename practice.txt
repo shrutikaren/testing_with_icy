@@ -20,7 +20,11 @@ So how do I make sure that the initialized repo in my local computer showcases o
 If you run into:
 remote: Invalid username or token. Password authentication is not supported for Git operations.
 fatal: Authentication failed for 'https://github.com/shrutikaren/testing_with_icy.git/'
-
+1. Rerun git push -u origin main  and it will pop open a GitHub login packages
+2. Try these commands instead:
+    ssh-keygen -t ed25519 -C "your_email@example.com"
+    git remote set-url origin git@github.com:shrutikaren/testing_with_icy.git
+    
 Create your SSH keys: 
 - Settings --> Developer Settings --> Personal Access token
 - repo + write:packages
